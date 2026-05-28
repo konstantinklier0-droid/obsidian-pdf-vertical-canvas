@@ -1,0 +1,9 @@
+{
+  "id": "pdf-vertical-canvas",
+  "name": "PDF Vertical Canvas",
+  "version": "1.0.7",
+  "minAppVersion": "1.4.0",
+  "description": "Import a PDF into the active Canvas with all pages stacked top-to-bottom in a single column.",
+  "author": "Custom build",
+  "isDesktopOnly": true
+}
